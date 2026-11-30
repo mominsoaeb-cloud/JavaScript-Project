@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Switch Statement</title>
+        <script src="JavaScript/JavaScript_1.js" defer></script>
+        <style>
+            body {
+                max-width: 760px;
+                margin: 40px auto;
+                padding: 0 24px;
+                color: #233044;
+                background-color: #f3f7fb;
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+            }
+
+            h1 {
+                color: #183b5b;
+            }
+
+            h3 {
+                margin-bottom: 8px;
+            }
+
+            ul {
+                padding: 18px 24px 18px 44px;
+                background-color: #ffffff;
+                border-radius: 8px;
+                box-shadow: 0 2px 8px rgba(35, 48, 68, 0.08);
+            }
+
+            #Sport_Input {
+                box-sizing: border-box;
+                min-height: 40px;
+                padding: 8px 10px;
+                border: 1px solid #aebdca;
+                border-radius: 5px;
+                font: inherit;
+            }
+
+            button {
+                padding: 9px 16px;
+                border: 0;
+                border-radius: 5px;
+                font: inherit;
+                cursor: pointer;
+                transition: background-color 160ms ease, transform 160ms ease;
+            }
+
+            .submit-button {
+                color: #183b5b;
+                background-color: #addfff;
+            }
+
+            .submit-button:hover {
+                background-color: #79c7f5;
+                transform: translateY(-1px);
+            }
+
+            .submit-button:focus-visible,
+            .action-button:focus-visible {
+                outline: 3px solid #276b9a;
+                outline-offset: 2px;
+            }
+
+            .action-button {
+                margin: 8px 0 16px;
+                color: #ffffff;
+                background-color: #315d7c;
+            }
+
+            .action-button:hover {
+                background-color: #24445c;
+            }
+
+            #output {
+                min-height: 1.6em;
+                font-weight: bold;
+            }
+
+            #ID_Name {
+                display: block;
+                max-width: 100%;
+                height: auto;
+                border: 2px solid #6c8499;
+                border-radius: 6px;
+                background-color: #ffffff;
+            }
+
+            @media (max-width: 520px) {
+                body {
+                    margin: 24px auto;
+                    padding: 0 16px;
+                }
+
+                #Sport_Input {
+                    width: 100%;
+                    margin-bottom: 8px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>What is your favorite sport like you to to play?</h1>
+        <h3> Pick your favorite sport from the list: </h3>
+        <ul>
+            <li>Cricket</li>
+            <li>Football</li>
+            <li>Basketball</li>
+            <li>Rugby</li>
+            <li>Hockey</li>
+            <li>Tennis</li>
+            <li>Badminton</li>
+        </ul>
+        <h3>Enter your choice below : </h3>
+     
+        <input id="Sport_Input" type="text">
+        <button class="submit-button" type="button" onclick="Sport_Function()">Submit Sport</button>
+        <p id="output"></p> <br>
+
+        <h1 class="Click">This text will change!</h1>
+        <h3 class="Click">This text will not change.</h3>
+        <button class="action-button" type="button" onclick="Hello_World_Function()">Click me!</button>
+
+        <canvas id="ID_Name" width="500" height="250"></canvas>
+        <br>
+        <button class="action-button" type="button" onclick="Draw_Color_Canvas()">Draw Different Colors</button>
+    </body>
+</html>

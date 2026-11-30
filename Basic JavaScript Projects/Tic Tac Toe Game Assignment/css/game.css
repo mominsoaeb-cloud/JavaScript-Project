@@ -1,0 +1,39 @@
+/*This container include our table and our canvas.*/
+body {
+    background-color: #f0f8ff;
+}
+
+.center-container {
+    /* This property sets width and margin of our container*/
+    position: relative;
+    width: 608px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+table {
+    border-collapse: collapse;
+    border-style: none;
+}
+
+td {
+    cursor: pointer;
+    border: 4px solid lightblue;
+    padding: 0px;
+    width: 200px;
+    height: 200px;
+    filter: contrast(3);
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    pointer-events: none;
+}

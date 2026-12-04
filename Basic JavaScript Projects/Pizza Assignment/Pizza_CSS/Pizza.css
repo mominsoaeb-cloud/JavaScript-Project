@@ -1,0 +1,106 @@
+#menuBG {
+    width: 600px;
+    min-height: 470px;
+    margin:10px auto;
+    background-color: #fff8e7;
+    border: 3px solid #000;
+    border-radius: 12px;
+}
+
+#frmMenu {
+    width: 600px;
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    align-items: start;
+}
+
+#btnOrder:hover {
+    background-color: #344e2f;
+    color: #b1dfc7;
+}
+
+#totalPrice {
+    width: 200px;
+    height: 190px;
+    margin:0 auto;
+    float: right;
+}
+
+.left {
+    width: 200px;
+    height: 200px;
+    float: none;
+}
+
+.right {
+    width: 200px;
+    height: 200px;
+    float: none;
+}
+
+.middle {
+    width: 200px;
+    height: 200px;
+    float: none;
+}
+
+#showText {
+    width: 200px;
+    height: 190px;
+    margin: 0px auto;
+    float: left;
+}
+
+#cart {
+    top:0; margin:0px auto;
+    width: 400px;
+    height: 200px;
+    grid-column: 1 / -1;
+}
+ #btnOrder {
+    display: block;
+    margin: 10px auto 24px;
+    width: 150px;
+    height: 52px;
+    background-color: #607442;
+    color: #fff8e7;
+    border: 2px solid #000;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+ }
+
+body {
+    background-color: #46523a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-size-adjust: none;
+    color: #3b3d2e;
+}
+
+h1 {
+    font-size: 34px;
+    color: #344e2f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    font-stretch: normal;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #596b3c;
+    font-size: 22px;
+    text-align: center;
+}
+
+div {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3b3d2e;
+}

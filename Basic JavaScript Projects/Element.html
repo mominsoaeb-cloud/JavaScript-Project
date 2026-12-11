@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elements Challenge</title>
+</head>
+<body>
+  <h1 id="challenge-heading">Before Clicking</h1>
+  <p id="challenge-status">Click the button to update this element using the HTML DOM document object.</p>
+  <button id="update-btn" type="button">Update Element</button>
+
+  <script>
+    const button = document.getElementById("update-btn");
+    const heading = document.getElementById("challenge-heading");
+    const statusText = document.getElementById("challenge-status");
+
+    button.addEventListener("click", function () {
+      heading.textContent = "Updated via document.getElementById()";
+      statusText.textContent = "Element properties updated successfully in the browser.";
+      statusText.style.fontWeight = "bold";
+    });
+  </script>
+</body>
+</html>

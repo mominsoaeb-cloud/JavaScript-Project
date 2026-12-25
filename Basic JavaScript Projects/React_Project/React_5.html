@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Contact Button &amp; Popup Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 40px;
+            min-height: 150vh; /* Extra height so you can scroll and test positioning */
+        }
+
+        /* Bottom-right contact button */
+        .sticky-contact-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: #04AA6D;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 14px 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            transition: background-color 0.25s ease, transform 0.2s ease;
+        }
+
+        .sticky-contact-btn:hover {
+            background-color: #038d5b;
+            transform: translateY(-2px);
+        }
+
+        /* Popup form container - hidden until opened */
+        .form-popup {
+            display: none;
+            position: fixed;
+            bottom: 84px;
+            right: 24px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            z-index: 20;
+        }
+
+        .form-container {
+            width: 320px;
+            max-width: calc(100vw - 48px);
+            padding: 18px;
+            background-color: #ffffff;
+            border-radius: 8px;
+        }
+
+        .form-container h2 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            font-size: 20px;
+        }
+
+        .form-container label {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+
+        .form-container input[type="text"],
+        .form-container input[type="email"],
+        .form-container textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 14px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #f7f7f7;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        .form-container textarea {
+            min-height: 85px;
+            resize: vertical;
+        }
+
+        .form-container input:focus,
+        .form-container textarea:focus {
+            background-color: #ececec;
+            outline: 2px solid #04AA6D;
+            outline-offset: -2px;
+        }
+
+        .form-container .btn {
+            background-color: #04AA6D;
+            color: white;
+            padding: 12px 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .form-container .btn:hover {
+            background-color: #038d5b;
+        }
+
+        .form-container .cancel {
+            background-color: #d9534f;
+        }
+
+        .form-container .cancel:hover {
+            background-color: #b52b27;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Page Content</h1>
+    <p>Scroll down or click the <strong>Contact Us</strong> button in the bottom-right corner to open the contact form.</p>
+
+    <button type="button" class="sticky-contact-btn" onclick="openForm()">Contact Us</button>
+
+    <div class="form-popup" id="contactPopup">
+        <form action="/action_page.php" class="form-container" onsubmit="return submitContactForm()">
+            <h2>Contact Form</h2>
+
+            <label for="name"><b>Name</b></label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+
+            <label for="email"><b>Email</b></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="message"><b>Message</b></label>
+            <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+
+            <button type="submit" class="btn">Send</button>
+            <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+        </form>
+    </div>
+
+    <script>
+        function openForm() {
+            document.getElementById("contactPopup").style.display = "block";
+        }
+
+        function closeForm() {
+            document.getElementById("contactPopup").style.display = "none";
+        }
+
+        function submitContactForm() {
+            alert("Message sent!");
+            closeForm();
+            return false; // Remove or adjust when connecting to a live backend
+        }
+    </script>
+
+</body>
+</html>

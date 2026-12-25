@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Contact Form</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 40px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Button used to open the contact form - fixed at the bottom of the page */
+        .open-button {
+            background-color: #555;
+            color: white;
+            padding: 16px 20px;
+            border: none;
+            cursor: pointer;
+            opacity: 0.85;
+            position: fixed;
+            bottom: 23px;
+            right: 28px;
+            width: 280px;
+        }
+
+        .open-button:hover {
+            opacity: 1;
+        }
+
+        /* The popup form - hidden by default */
+        .form-popup {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            right: 15px;
+            border: 3px solid #f1f1f1;
+            z-index: 9;
+        }
+
+        /* Add styles to the form container */
+        .form-container {
+            max-width: 320px;
+            padding: 16px;
+            background-color: white;
+        }
+
+        /* Full-width input and textarea fields */
+        .form-container input[type=text],
+        .form-container input[type=email],
+        .form-container textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 5px 0 18px 0;
+            border: none;
+            background: #f1f1f1;
+            font-family: inherit;
+        }
+
+        .form-container textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        /* When the inputs get focus, do something */
+        .form-container input[type=text]:focus,
+        .form-container input[type=email]:focus,
+        .form-container textarea:focus {
+            background-color: #ddd;
+            outline: none;
+        }
+
+        /* Set a style for the submit/send button */
+        .form-container .btn {
+            background-color: #04AA6D;
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 10px;
+            opacity: 0.85;
+        }
+
+        /* Add a red background color to the cancel/close button */
+        .form-container .cancel {
+            background-color: #d9534f;
+        }
+
+        /* Add some hover effects to buttons */
+        .form-container .btn:hover,
+        .open-button:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Popup Contact Form</h2>
+    <p>Click the button in the bottom-right corner to open the contact form.</p>
+
+    <button type="button" class="open-button" onclick="openForm()">Contact Us</button>
+
+    <div class="form-popup" id="myForm">
+        <form action="/action_page.php" class="form-container" onsubmit="return handleSubmit()">
+            <h1>Contact</h1>
+
+            <label for="name"><b>Name</b></label>
+            <input type="text" id="name" placeholder="Enter your name" name="name" required>
+
+            <label for="email"><b>Email</b></label>
+            <input type="email" id="email" placeholder="Enter your email" name="email" required>
+
+            <label for="message"><b>Message</b></label>
+            <textarea id="message" placeholder="Write your message..." name="message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+            <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+        </form>
+    </div>
+
+    <script>
+        function openForm() {
+            document.getElementById("myForm").style.display = "block";
+        }
+
+        function closeForm() {
+            document.getElementById("myForm").style.display = "none";
+        }
+
+        function handleSubmit() {
+            alert("Thank you! Your message has been submitted.");
+            closeForm();
+            return false; // Prevents page reload for local testing; remove when using a live backend
+        }
+    </script>
+
+</body>
+</html>

@@ -2,9 +2,9 @@
 
 This repository contains JavaScript exercises and web projects, along with Momin's portfolio website.
 
-## Portfolio
+## GitHub Pages
 
-The portfolio is published with GitHub Pages:
+The portfolio is ready to publish with GitHub Pages. Set the Pages source to the `main` branch and `/` (root) folder; it will then be available at:
 
 https://mominsoaeb-cloud.github.io/JavaScript-Project/
 
